@@ -1,0 +1,3 @@
+# keep line endings LF in the repo regardless of the checkout platform
+* text=auto eol=lf
+*.png binary
