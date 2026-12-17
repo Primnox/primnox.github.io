@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Primnox</title>
+<meta name="description" content="What leaves your computer when you use Primnox, and what never does.">
+<meta property="og:title" content="Privacy · Primnox">
+<meta property="og:description" content="What leaves your computer when you use Primnox, and what never does.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.primnox.tech/privacy/">
+<meta property="og:image" content="https://www.primnox.tech/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.primnox.tech/privacy/">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<!-- Someone already inside the site isn't shown its opening when they go to the front page. -->
+<script>try { sessionStorage.setItem('opened', '1'); } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="bar">
+  <a class="brand" href="/" aria-label="Primnox, home">
+    <svg viewBox="0 0 48 56" aria-hidden="true"><path d="M22 8 C22 6.3 20.6 5 18.9 5.4 L15.2 6.3 C13.8 6.6 12.8 7.9 12.8 9.3 L12.8 42.5 C12.8 44.6 15.3 45.7 16.8 44.2 L21.4 39.6 C21.8 39.2 22 38.7 22 38.1 Z" fill="currentColor"/><path d="M26 3.6 C26 2.1 27.6 1.1 28.9 1.8 L34.3 4.6 C35.3 5.1 36 6.2 36 7.4 L36 24.6 C36 25.8 35.3 26.9 34.3 27.4 L28.9 30.2 C27.6 30.9 26 29.9 26 28.4 Z" fill="#8E95E1"/></svg>
+    <span>Primnox</span>
+  </a>
+  <nav class="links" aria-label="Pages">
+    <a href="/pricing/">Pricing</a>
+    <a href="/docs/">Docs</a>
+    <a href="/whats-new/">What’s new</a>
+    <a href="/privacy/" aria-current="page">Privacy</a>
+  </nav>
+  <details class="menu">
+    <summary>Menu</summary>
+    <nav aria-label="Pages">
+    <a href="/pricing/">Pricing</a>
+    <a href="/docs/">Docs</a>
+    <a href="/whats-new/">What’s new</a>
+    <a href="/privacy/" aria-current="page">Privacy</a>
+    </nav>
+  </details>
+  <a class="button" href="/download/">Download</a>
+</header>
+<main id="main">
+<section class="tile lead" data-c="bone">
+    <h1>What leaves your computer.</h1>
+    <p>Your chats, memory and files are kept on your computer, and Primnox has no copy of them. This page says what does go out, and when.</p>
+  </section>
+
+  <section class="text">
+    <h2>When you use the app</h2>
+    <dl class="goes">
+      <div><dt>A model on your computer</dt><dd><b>Nothing leaves.</b></dd></div>
+      <div><dt>A model in the cloud</dt><dd><b>Your message and what it needs to answer</b> go to that provider, under their terms. Primnox looks for names, emails, addresses and the like first, and swaps them for placeholders. This is on unless you turn it off.</dd></div>
+      <div><dt>Searching the web</dt><dd><b>Your search</b> goes to the search service, and the pages you ask for see a visit.</dd></div>
+      <div><dt>Connected apps</dt><dd><b>What you ask for</b> goes to the app you connected, such as Google or GitHub.</dd></div>
+      <div><dt>Signing in</dt><dd><b>Your email address</b> goes to our account service, which runs on Supabase.</dd></div>
+      <div><dt>The test check-in</dt><dd><b>Your account, the version, your operating system and the time</b>, so we know who is still testing. It says nothing about what you did. Turn it off in Settings › Account › Beta.</dd></div>
+      <div><dt>Looking for updates</dt><dd><b>A request to GitHub</b>, to see if there’s a newer version. Turn it off in Settings › About.</dd></div>
+      <div><dt>Helper models</dt><dd><b>A download request</b> to Hugging Face or GitHub, when a small model Primnox uses to find personal details or search isn’t on your computer yet. Nothing of yours is sent with it.</dd></div>
+      <div><dt>Backup, if you turn it on</dt><dd><b>An encrypted copy</b> goes to a private place in your own GitHub. We can’t read it.</dd></div>
+    </dl>
+  </section>
+
+  <section class="text">
+    <h2>The swapping misses some</h2>
+    <p>In our own test of hard cases, about one personal detail in five still got through. Phone numbers, Indian ID numbers, and names in Indian scripts are the weak ones. If something must never leave, use a model on your own computer.</p>
+    <p><a href="/docs/known-limits.html">All the known limits</a></p>
+  </section>
+
+  <section class="text">
+    <h2>What it never remembers</h2>
+    <p>Card, bank and ID numbers, passwords and keys, criminal history and immigration status are not saved to memory, even if a chat mentions them. They can still be in the chat itself, on your computer.</p>
+  </section>
+
+  <section class="text">
+    <h2>This website</h2>
+    <p>It has no cookies, no ads and no tracking. It is hosted on GitHub Pages, and GitHub sees your IP address when a page loads.</p>
+  </section>
+
+  <section class="text">
+    <h2>Primnox on the web</h2>
+    <p>The browser version is a separate thing, also in testing, and it works differently: what you type there goes to the model as you typed it. <a href="/docs/web.html">How the web version keeps your chats</a></p>
+  </section>
+</main>
+<footer>
+  <p>Primnox is still in testing.</p>
+  <nav aria-label="Everything here">
+    <a href="/download/">Download</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/docs/">Docs</a>
+    <a href="/whats-new/">What’s new</a>
+    <a href="/privacy/" aria-current="page">Privacy</a>
+    <a href="https://github.com/Primnox/public/issues" rel="noopener">Report a problem</a>
+  </nav>
+</footer>
+</body>
+</html>

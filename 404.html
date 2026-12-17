@@ -2,10 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Primnox</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nothing here · Primnox</title>
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=/">
-<script>location.replace('/');</script>
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<!-- Someone already inside the site isn't shown its opening when they go to the front page. -->
+<script>try { sessionStorage.setItem('opened', '1'); } catch (e) {}</script>
 </head>
-<body><p>Nothing built here yet. <a href="/">Back to the site</a>.</p></body>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="bar">
+  <a class="brand" href="/" aria-label="Primnox, home">
+    <svg viewBox="0 0 48 56" aria-hidden="true"><path d="M22 8 C22 6.3 20.6 5 18.9 5.4 L15.2 6.3 C13.8 6.6 12.8 7.9 12.8 9.3 L12.8 42.5 C12.8 44.6 15.3 45.7 16.8 44.2 L21.4 39.6 C21.8 39.2 22 38.7 22 38.1 Z" fill="currentColor"/><path d="M26 3.6 C26 2.1 27.6 1.1 28.9 1.8 L34.3 4.6 C35.3 5.1 36 6.2 36 7.4 L36 24.6 C36 25.8 35.3 26.9 34.3 27.4 L28.9 30.2 C27.6 30.9 26 29.9 26 28.4 Z" fill="#8E95E1"/></svg>
+    <span>Primnox</span>
+  </a>
+  <nav class="links" aria-label="Pages">
+    <a href="/pricing/">Pricing</a>
+    <a href="/docs/">Docs</a>
+    <a href="/whats-new/">What’s new</a>
+    <a href="/privacy/">Privacy</a>
+  </nav>
+  <details class="menu">
+    <summary>Menu</summary>
+    <nav aria-label="Pages">
+    <a href="/pricing/">Pricing</a>
+    <a href="/docs/">Docs</a>
+    <a href="/whats-new/">What’s new</a>
+    <a href="/privacy/">Privacy</a>
+    </nav>
+  </details>
+  <a class="button" href="/download/">Download</a>
+</header>
+<main id="main">
+<section class="tile lead" data-c="peri">
+    <h1>There’s nothing on this part of the desk.</h1>
+    <p>The page has moved, or was never here.</p>
+    <a class="button ink" href="/">Go to the front page</a>
+  </section>
+</main>
+<footer>
+  <p>Primnox is still in testing.</p>
+  <nav aria-label="Everything here">
+    <a href="/download/">Download</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/docs/">Docs</a>
+    <a href="/whats-new/">What’s new</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="https://github.com/Primnox/public/issues" rel="noopener">Report a problem</a>
+  </nav>
+</footer>
+</body>
 </html>
